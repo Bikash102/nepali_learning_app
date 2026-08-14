@@ -1,0 +1,50 @@
+{
+  "id": "level1-pack",
+  "name": "Level 1 Starter Pack",
+  "version": "1.0.0",
+  "description": "A starter curriculum pack for Nepali vowels and simple words.",
+  "lessons": [
+    {
+      "id": "vowel-a",
+      "title": "अ",
+      "nepaliText": "अ",
+      "romanization": "a",
+      "englishMeaning": "The first Nepali vowel",
+      "audio": "audio/vowel-a.mp3",
+      "illustration": "images/vowel-a.png",
+      "difficulty": "beginner",
+      "estimatedDuration": 8,
+      "xpReward": 10,
+      "prerequisites": [],
+      "tags": ["vowels", "starter"],
+      "activities": [
+        {"type": "learn", "title": "Meet the sound", "prompt": "Say the vowel out loud."},
+        {"type": "listen", "title": "Hear the sound", "audio": "audio/vowel-a.mp3"},
+        {"type": "repeat", "title": "Repeat it", "prompt": "Say it slowly."},
+        {"type": "multipleChoice", "title": "Choose the sound", "options": ["अ", "आ", "इ"], "correctAnswer": "अ"},
+        {"type": "speakingPractice", "title": "Practice speaking", "prompt": "Try saying the vowel"}
+      ]
+    },
+    {
+      "id": "vowel-aa",
+      "title": "आ",
+      "nepaliText": "आ",
+      "romanization": "aa",
+      "englishMeaning": "A longer vowel sound",
+      "audio": "audio/vowel-aa.mp3",
+      "illustration": "images/vowel-aa.png",
+      "difficulty": "beginner",
+      "estimatedDuration": 8,
+      "xpReward": 12,
+      "prerequisites": ["vowel-a"],
+      "tags": ["vowels", "starter"],
+      "activities": [
+        {"type": "learn", "title": "Meet the sound", "prompt": "Compare it with the first sound."},
+        {"type": "listen", "title": "Hear the sound", "audio": "audio/vowel-aa.mp3"},
+        {"type": "repeat", "title": "Repeat it", "prompt": "Say it slowly."},
+        {"type": "multipleChoice", "title": "Choose the sound", "options": ["अ", "आ", "ई"], "correctAnswer": "आ"},
+        {"type": "speakingPractice", "title": "Practice speaking", "prompt": "Try saying the vowel"}
+      ]
+    }
+  ]
+}

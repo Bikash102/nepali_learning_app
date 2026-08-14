@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="96" x2="392" y2="416" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9D9"/>
+      <stop offset="1" stop-color="#FFD7B8"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="196" y1="144" x2="316" y2="352" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB44C"/>
+      <stop offset="1" stop-color="#FF6A6A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="228" fill="url(#g1)" opacity="0.35"/>
+  <ellipse cx="256" cy="362" rx="132" ry="32" fill="#5DBB63" opacity="0.26"/>
+  <g transform="translate(88 118)">
+    <ellipse cx="168" cy="104" rx="126" ry="42" fill="#74C476" opacity="0.35"/>
+    <ellipse cx="168" cy="104" rx="92" ry="28" fill="#4AAE4E" opacity="0.25"/>
+    <path d="M168 44C156 68 138 82 120 94C140 98 155 116 168 142C181 116 196 98 216 94C198 82 180 68 168 44Z" fill="#FF5FA2"/>
+    <path d="M132 72C118 82 106 96 100 114C122 112 140 118 154 130C148 112 144 92 132 72Z" fill="#FF8DB9"/>
+    <path d="M204 72C218 82 230 96 236 114C214 112 196 118 182 130C188 112 192 92 204 72Z" fill="#FF8DB9"/>
+    <path d="M168 60C164 84 164 108 168 132C172 108 172 84 168 60Z" stroke="#FFF8E8" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="168" cy="104" r="18" fill="#FFDA59"/>
+    <circle cx="168" cy="104" r="8" fill="#FFF9D9"/>
+    <path d="M168 144C168 180 168 210 168 236" stroke="#5AAE50" stroke-width="12" stroke-linecap="round"/>
+    <path d="M168 176C145 178 126 186 112 200" stroke="#5AAE50" stroke-width="10" stroke-linecap="round"/>
+    <path d="M168 184C191 188 212 198 228 214" stroke="#5AAE50" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="104" cy="200" r="18" fill="#A7E37C" opacity="0.8"/>
+    <circle cx="232" cy="212" r="14" fill="#A7E37C" opacity="0.8"/>
+  </g>
+  <circle cx="382" cy="120" r="18" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="394" cy="142" r="8" fill="#FFFFFF" opacity="0.7"/>
+</svg>

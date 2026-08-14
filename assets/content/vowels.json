@@ -1,0 +1,34 @@
+[
+  {
+    "id": "nepali_a_001",
+    "category": "vowels",
+    "level": "beginner",
+    "character": "अ",
+    "pronunciation": "अ",
+    "word": "अनार",
+    "meaning": "Pomegranate",
+    "image": "assets/images/nepali/words/anar.png",
+    "audio": "assets/audio/nepali/a/anar.mp3",
+    "animationType": "celebration",
+    "exampleSentence": "अनार धेरै राम्रो छ।",
+    "difficulty": "beginner",
+    "order": 1,
+    "completionStatus": true
+  },
+  {
+    "id": "nepali_a_002",
+    "category": "vowels",
+    "level": "beginner",
+    "character": "आ",
+    "pronunciation": "आ",
+    "word": "आमा",
+    "meaning": "Mother",
+    "image": "assets/images/nepali/words/amaa.png",
+    "audio": "assets/audio/nepali/a/amaa.mp3",
+    "animationType": "celebration",
+    "exampleSentence": "आमा घरमा छन्।",
+    "difficulty": "beginner",
+    "order": 2,
+    "completionStatus": true
+  }
+]

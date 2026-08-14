@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="120" y1="104" x2="392" y2="404" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5D8"/>
+      <stop offset="1" stop-color="#E5F8F1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="228" fill="url(#g1)" opacity="0.42"/>
+  <g transform="translate(102 122)">
+    <path d="M168 80c22 0 40 18 40 40v96c0 22-18 40-40 40s-40-18-40-40v-96c0-22 18-40 40-40Z" fill="#8BC34A"/>
+    <path d="M140 104c0-18 12-34 28-42 16 8 28 24 28 42-12 6-20 12-28 22-8-10-16-16-28-22Z" fill="#5AAE50"/>
+    <path d="M140 148c-26 10-44 28-56 54 16 10 34 14 54 12" stroke="#3D9965" stroke-width="12" stroke-linecap="round"/>
+    <path d="M196 148c26 10 44 28 56 54-16 10-34 14-54 12" stroke="#3D9965" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="154" cy="142" r="9" fill="#FFF"/>
+    <circle cx="182" cy="142" r="9" fill="#FFF"/>
+    <path d="M160 168C168 176 172 176 180 168" stroke="#D45A57" stroke-width="8" stroke-linecap="round"/>
+    <path d="M168 230V284" stroke="#3D9965" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="90" cy="102" r="10" fill="#FFF" opacity="0.8"/>
+    <circle cx="286" cy="120" r="12" fill="#FFF" opacity="0.7"/>
+  </g>
+</svg>
